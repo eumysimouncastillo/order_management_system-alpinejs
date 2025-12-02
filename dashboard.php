@@ -1,7 +1,7 @@
 <?php
 require 'auth.php';
 require_login();
-// Only admins access POS; superadmins could also use it but typically admin role is cashier. 
+// Only admins access POS; superadmins could also use it but typically admin role is cashier. test change 
 if ($_SESSION['role']!='admin' && $_SESSION['role']!='superadmin') { die('Access denied'); }
 require 'db.php';
 // fetch products
